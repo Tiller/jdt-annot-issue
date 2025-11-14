@@ -1,0 +1,15 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.example'
+version = '0.0.1-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'org.springframework.security:spring-security-config:6.4.1'
+    implementation 'org.springframework.security:spring-security-web:6.4.1'
+}
