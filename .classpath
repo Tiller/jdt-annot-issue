@@ -1,12 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <classpath>
-	<classpathentry kind="src" output="bin/main" path="src/main/java">
+	<classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>
+	<classpathentry kind="output" path="bin/default"/>
+	<classpathentry output="bin/main" kind="src" path="src/main/java">
 		<attributes>
 			<attribute name="gradle_scope" value="main"/>
 			<attribute name="gradle_used_by_scope" value="main,test"/>
 		</attributes>
 	</classpathentry>
-	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-17/"/>
-	<classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>
-	<classpathentry kind="output" path="bin/default"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-25/"/>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-config/6.4.1/b58f80cfc86ad3469ec4693aeb8dcc5262770ad7/spring-security-config-6.4.1-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-config/6.4.1/99a10c3cf8d9ecf6da3170dd281f2a46cfc0393c/spring-security-config-6.4.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-web/6.4.1/a176afbd287131e3de07f080a68d49fa3c91665c/spring-security-web-6.4.1-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-web/6.4.1/8dafeff9aa4e87c38b70d78e56388c50953549be/spring-security-web-6.4.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-core/6.4.1/e1ee17099e87ff4d6aeee307e9341b2b45d0eb70/spring-security-core-6.4.1-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-core/6.4.1/237c40a19bd02fa7d09e1b9456d6c603c6777e60/spring-security-core-6.4.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-context/6.2.0/4a9734e09f9b56f89d2855311cbcb0dae0ae4333/spring-context-6.2.0-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-context/6.2.0/c08dc2bbbe833de7ceda56e8b8bbcc7014413a2a/spring-context-6.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-aop/6.2.0/dec16b63597546ac34295f1e9d6a4d5bfefb5467/spring-aop-6.2.0-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-aop/6.2.0/999012dfb56640f7babdf4f6c55b3f59c1596f3f/spring-aop-6.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-web/6.2.0/f25e9b9120f43497c0dd25198bac0ec75c20df45/spring-web-6.2.0-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-web/6.2.0/e1b702476fe83b2354baf88b8179f71c53fbbfae/spring-web-6.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-beans/6.2.0/22e86009a6470dc49c4ab5c876b4dcfa90151265/spring-beans-6.2.0-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-beans/6.2.0/972694ca3c2f44d64d55429dfcc6ca2dfa9fddf/spring-beans-6.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-expression/6.2.0/d4a07b43c7c57523363f3cf2c6699f0bdb4f2538/spring-expression-6.2.0-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-expression/6.2.0/7e92dcd147157641446081db281e9437d8f4dcd/spring-expression-6.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-core/6.2.0/63c5d9cff5795f439740454baa3e092cc14a277/spring-core-6.2.0-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-core/6.2.0/b0d65768b9f99204857dc9a5548443c04ba61c79/spring-core-6.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-crypto/6.4.1/e545f2e9b6c27f757c6f0830100e434e9ee45ed0/spring-security-crypto-6.4.1-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework.security/spring-security-crypto/6.4.1/f5a3c34ffb1ff2650724f25586326cd78778eacc/spring-security-crypto-6.4.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-observation/1.14.1/2c352a31485e87d45e07bb0890567af9d81608e1/micrometer-observation-1.14.1-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-observation/1.14.1/db326347a09c9c18b4149aae98b38d280cafdeb9/micrometer-observation-1.14.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-jcl/6.2.0/2d3a5f63451522df16123fc4f19ab3616459bdfa/spring-jcl-6.2.0-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/org.springframework/spring-jcl/6.2.0/2b8e7bb1e751bf585e7db6de1d375c599e0c8cf5/spring-jcl-6.2.0.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry sourcepath="/home/michael.longo/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-commons/1.14.1/e352d72faac0a45446e821cc4b0f5170863c0e27/micrometer-commons-1.14.1-sources.jar" kind="lib" path="/home/michael.longo/.gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-commons/1.14.1/b7cf441e6c9de70794b09086751a8ec0e311d47e/micrometer-commons-1.14.1.jar">
+		<attributes>
+			<attribute name="gradle_used_by_scope" value="main,test"/>
+		</attributes>
+	</classpathentry>
 </classpath>
